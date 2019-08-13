@@ -1,4 +1,4 @@
-Welcome to the Loop wiki!
+**Updating Frameworks**
 
 Updating frameworks is complex.  First fork the following 5 frameworks:
 
@@ -18,3 +18,9 @@ github "yourRepoHere/rileylink_ios" "yourBranchHere"
 github "LoopKit/Amplitude-iOS" "decreepify"
 
 Then update cartfile of each one of those frameworks to:
+github "yourRepoHere/LoopKit" "yourBranchHere"  
+
+Additionally update cartfile of G4ShareSpy and CGMBLE kit to point to:
+github "yourRepoHere/dexcom-share-client-swift" "yourBranchHere"
+
+Commit all frameworks and push to your repo
